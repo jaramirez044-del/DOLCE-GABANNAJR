@@ -1,0 +1,166 @@
+/* ===============================
+   ESTILOS PRINCIPALES — TEMA “LUJO OSCURO D&G”
+   Basado en Negro, Dorado (Accent) y Blanco Roto (Texto)
+   =============================== */
+   * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    /* Se quita margin: 16px; para que el container de Bootstrap se centre */
+    font-family: 'Times New Roman', Times, serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background-color: #0d0d0d; /* Negro Profundo */
+    color: #f0f0f0; /* Blanco Roto para texto base */
+  }
+  
+  /* ===============================
+     TITULOS y TEXTO
+     =============================== */
+  h1, h2, h3, h4, h5, h6 {
+    color: #C9A13F; /* Dorado Metálico para títulos */
+    font-family: Georgia, serif;
+  }
+  
+  /* Estilo para simular una línea elegante bajo el título principal (si se añade) */
+  h1 {
+    border-bottom: 2px solid #C9A13F;
+    padding-bottom: 8px;
+    margin-top: 1rem;
+  }
+  
+  p {
+    color: #DADADA; /* Gris claro para texto de párrafo */
+    line-height: 1.6;
+  }
+  
+  li {
+    color: inherit; /* Hereda el color base, para no hacer todas las listas doradas */
+    margin-bottom: 4px;
+  }
+  
+  /* Tablas: Estilos para el cuerpo de la tabla */
+  .table tbody td {
+    color: #DADADA; /* Color de celda */
+  }
+  
+  /* ===============================
+     ENLACES
+     =============================== */
+  a {
+    color: #E0C97F; /* Dorado Claro */
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  
+  a:hover {
+    color: #F5E6A1; /* Dorado Brillante */
+  }
+  
+  /* ===============================
+     COMPONENTES BOOTSTRAP PERSONALIZADOS
+     =============================== */
+  
+  /* Navbar: Se oscurece un poco más el fondo del navbar para el tema oscuro */
+  .bg-body-tertiary {
+    background-color: rgba(13, 13, 13, 0.95) !important;
+    border-bottom: 1px solid #1a1a1a;
+  }
+  
+  /* Botones de Advertencia (Warning) a Dorado */
+  .btn-warning {
+    --bs-btn-color: #121212;
+    --bs-btn-bg: #E0C97F;
+    --bs-btn-border-color: #C9A13F;
+    --bs-btn-hover-color: #121212;
+    --bs-btn-hover-bg: #F5E6A1;
+    --bs-btn-hover-border-color: #E0C97F;
+  }
+  .btn-outline-warning {
+    --bs-btn-color: #E0C97F;
+    --bs-btn-border-color: #E0C97F;
+    --bs-btn-hover-color: #121212;
+    --bs-btn-hover-bg: #E0C97F;
+  }
+  
+  /* Nav Pills (Pills para el formulario de pedido) */
+  .nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+      background-color: #C9A13F; /* Dorado como color principal */
+      color: #000; /* Texto en negro para contraste */
+  }
+  .nav-pills .nav-link {
+      color: #DADADA;
+  }
+  
+  
+  /* Testimonios VIP con estilo destacado */
+  .testimonio-vip {
+    border: 2px solid #C9A13F !important;
+    background-color: #1a1a1a;
+    box-shadow: 0 0 10px rgba(201, 161, 63, 0.5);
+  }
+  .testimonio-vip .h6 {
+      color: #F5E6A1;
+  }
+  
+  /* ===============================
+     UTILIDADES
+     =============================== */
+  .object-fit-cover {
+    object-fit: cover;
+  }
+  
+  
+  /* ====== BOTÓN FLOTANTE WHATSAPP (Mantenido) ====== */
+  .whatsapp-float {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    z-index: 1055;
+    text-decoration: none;
+    transition: transform .2s ease, background-color .2s ease, opacity .2s ease;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    pointer-events: none;
+  }
+  
+  /* Estado visible */
+  .whatsapp-float.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  
+  /* Hover/focus */
+  .whatsapp-float:hover,
+  .whatsapp-float:focus {
+    background-color: #20b954;
+    transform: scale(1.1);
+    outline: none;
+  }
+  
+  /* ====== AJUSTES RESPONSIVOS ====== */
+  @media (max-width: 575.98px) {
+    /* Reserva espacio para el botón flotante en móvil si es necesario */
+    footer {
+      padding-bottom: 70px;
+    }
+  }
+  
+  /* ====== ACCESIBILIDAD ====== */
+  @media (prefers-reduced-motion: reduce) {
+    .whatsapp-float {
+      transition: none;
+    }
+  }

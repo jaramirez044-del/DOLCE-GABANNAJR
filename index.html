@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dolce & Gabbana Portofino Sneakers</title>
+  <meta name="description" content="Página de tenis Dolce & Gabbana Portofino de lujo.">
+  <meta name="keywords" content="tenis, sneakers, Dolce Gabbana, Portofino, moda, lujo">
+  <meta name="author" content="José">
+  <meta name="copyright" content="©️ 2025 Dolce & Gabbana. Todos los derechos reservados.">
+  <meta name="application-name" content="Dolce & Gabbana Store">
+  <meta name="generator" content="VSCode">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <section class="container my-3">
+    <div id="banner" class="p-4 rounded bg-dark text-white">
+      <h2 class="h4 mb-2">💎 Promo Exclusiva</h2>
+      <p class="mb-0"> Envío gratis en compras mayores a $2,499</p>
+    </div>
+    <button id="btnPromo" class="btn btn-warning btn-sm mt-2">
+      Cambiar promoción
+    </button>
+  </section>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <span class="fw-semibold">Dolce & Gabbana Store</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tablaProductos">Inventario</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pedido">Pedido</a></li>
+        </ul>
+
+        <button class="btn btn-outline-warning btn-sm me-2" data-bs-toggle="modal" data-bs-target="#modalAviso">
+          Aviso Legal
+        </button>
+
+        <button id="btnToast" class="btn btn-outline-info btn-sm">
+          Toast
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="container mt-3">
+    <div class="alert alert-info" role="alert">
+      Explora la colección más reciente de <strong>Dolce & Gabbana Portofino</strong>.
+    </div>
+  </div>
+
+  <main class="container my-4">
+    <div class="row g-4">
+      <div class="col-12 col-lg-8">
+
+        <div id="heroCarousel" class="carousel slide mb-4" data-bs-ride="carousel" aria-label="Promociones destacadas">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+              aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+
+          <div class="carousel-inner rounded-3 shadow-lg">
+            <div class="carousel-item active">
+              <img src="tenisrojos.png.webp" class="d-block w-100 object-fit-cover" alt="Tenis rojos en promoción"
+                style="height:380px;">
+              <div class="carousel-caption d-none d-md-block text-start">
+                <h5 class="fw-bold">Portofino Premium</h5>
+                <p>Tenis bicolor con logo D&G. Descúbrelos.</p>
+                <a href="#catalogo" class="btn btn-light btn-sm">Ver catálogo</a>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img src="tenis4.0.webp" class="d-block w-100 object-fit-cover" alt="Estilo y elegancia D&G"
+                style="height:380px;">
+              <div class="carousel-caption d-none d-md-block">
+                <h5 class="fw-bold">Elegancia Pura</h5>
+                <p>Estilo que define el lujo.</p>
+                <a href="#tablaProductos" class="btn btn-light btn-sm">Inventario</a>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img src="tenis5.0.webp" class="d-block w-100 object-fit-cover" alt="Ofertas especiales"
+                style="height:380px;">
+              <div class="carousel-caption d-none d-md-block text-end">
+                <h5 class="fw-bold">Ofertas Limitadas</h5>
+                <p>Ahorra en tu primer pedido con nuestro cupón.</p>
+                <button class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalCupon">
+                  Obtener cupón
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"
+            aria-label="Anterior">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"
+            aria-label="Siguiente">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+        <section id="catalogo" class="card shadow-sm mb-4">
+          <div class="row g-0">
+            <div class="col-md-5">
+              <img src="tenisnegro.png.jpeg" class="img-fluid rounded-start" alt="Tenis Dolce & Gabbana Portofino">
+            </div>
+            <div class="col-md-7">
+              <div class="card-body">
+                <h2 class="card-title h4 mb-2">Dolce & Gabbana Portofino Sneakers</h2>
+                <p class="card-text mb-1">Tenis de piel con detalles modernos e icónicos de la marca italiana.</p>
+                <p class="card-text fs-5 fw-semibold text-success">Precio: $17,500 MXN</p>
+
+                <a href="https://www.dolcegabbana.com/" target="_blank" class="btn btn-dark btn-sm">
+                  Comprar ahora
+                </a>
+
+                <hr class="my-4" />
+                <h3 class="h5">Características clave</h3>
+                <ul class="mb-0">
+                  <li>Material: piel de becerro premium</li>
+                  <li>Detalles metálicos en dorado</li>
+                  <li>Suela de goma ligera y cómoda</li>
+                  <li>Colores disponibles: blanco, negro, azul</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        <p class="small fst-italic text-end">★★★★☆ — “Muy cómodo y fresco.” — Cliente verificado</p>
+
+        <section class="mt-4" id="tablaProductos">
+          <h3 class="h5 mb-3">Inventario / Stock de modelos</h3>
+          <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle">
+              <thead class="table-dark">
+                <tr>
+                  <th>Modelo</th>
+                  <th>Precio</th>
+                  <th>Stock</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Portofino Sneaker</td>
+                  <td>$17,500</td>
+                  <td>10</td>
+                </tr>
+                <tr>
+                  <td>Portofino Graffiti Edition</td>
+                  <td>$18,200</td>
+                  <td>6</td>
+                </tr>
+                <tr>
+                  <td>Portofino Metallic</td>
+                  <td>$19,000</td>
+                  <td>4</td>
+                </tr>
+                <tr>
+                  <td>Portofino Classic</td>
+                  <td>$16,800</td>
+                  <td>7</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr class="fw-bold table-light text-dark">
+                  <td colspan="2"> Total de productos en stock</td>
+                  <td>27</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <section class="my-5">
+          <h3 class="h5 mb-3">Detalles adicionales</h3>
+          <p>
+            <button class="btn btn-outline-info btn-sm" type="button" data-bs-toggle="collapse"
+              data-bs-target="#infoExtra" aria-controls="infoExtra" aria-expanded="false">
+              Mostrar más detalles
+            </button>
+          </p>
+
+          <div class="collapse" id="infoExtra">
+            <div class="card card-body bg-light text-dark">
+              <strong>Información de la marca:</strong> Si quieres comprar los mejores tenis del todo el mundo, explora la colección completa en el sitio oficial de Dolce & Gabbana.
+            </div>
+          </div>
+        </section>
+
+        <section class="my-5">
+          <h3 class="h5 mb-3">Preguntas frecuentes:</h3>
+          <div class="accordion" id="miAcordeon">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="encabezadoUno">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelUno"
+                  aria-expanded="true" aria-controls="panelUno">
+                  ¿Cuánto tarda el envío?
+                </button>
+              </h2>
+              <div id="panelUno" class="accordion-collapse collapse show" aria-labelledby="encabezadoUno"
+                data-bs-parent="#miAcordeon">
+                <div class="accordion-body">
+                  Los envíos tardan entre **2 y 5 días hábiles**, dependiendo de tu ubicación.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="encabezadoDos">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#panelDos" aria-expanded="false" aria-controls="panelDos">
+                  Si no me gusta, ¿Puedo devolver el producto?
+                </button>
+              </h2>
+              <div id="panelDos" class="accordion-collapse collapse" aria-labelledby="encabezadoDos"
+                data-bs-parent="#miAcordeon">
+                <div class="accordion-body">
+                  Sí, tienes **7 días** para devolver el producto y obtener un reembolso completo, siempre y cuando esté en su estado original.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="encabezadoTres">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#panelTres" aria-expanded="false" aria-controls="panelTres">
+                  ¿Cuál es el método de pago?
+                </button>
+              </h2>
+              <div id="panelTres" class="accordion-collapse collapse" aria-labelledby="encabezadoTres"
+                data-bs-parent="#miAcordeon">
+                <div class="accordion-body">
+                  Aceptamos **Visa, Mastercard, Transferencia bancaria y PayPal**.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="pedido" class="my-5 p-4 border rounded shadow-lg">
+          <h3 class="h5 mb-4">🛍️ Configura y Genera tu Pedido</h3>
+
+          <ul class="nav nav-pills mb-3" id="pillsPedido" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="pills-producto-tab" data-bs-toggle="pill"
+                data-bs-target="#pills-producto" type="button" role="tab" aria-controls="pills-producto"
+                aria-selected="true">
+                1) Producto
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-personaliza-tab" data-bs-toggle="pill"
+                data-bs-target="#pills-personaliza" type="button" role="tab" aria-controls="pills-personaliza"
+                aria-selected="false">
+                2) Personaliza
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-resumen-tab" data-bs-toggle="pill" data-bs-target="#pills-resumen"
+                type="button" role="tab" aria-controls="pills-resumen" aria-selected="false">
+                3) Resumen
+              </button>
+            </li>
+          </ul>
+
+          <form id="formPedido" aria-label="Formulario de pedido">
+            <div class="tab-content" id="pillsPedidoContent">
+              <div class="tab-pane fade show active" id="pills-producto" role="tabpanel"
+                aria-labelledby="pills-producto-tab" tabindex="0">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="selModelo" class="form-label">Modelo</label>
+                    <select id="selModelo" class="form-select">
+                      <option value="" selected disabled>Elige un modelo</option>
+                      <option value="Portofino Sneaker" data-precio="17500">Portofino Sneaker ($17,500)</option>
+                      <option value="Portofino Graffiti" data-precio="18200">Portofino Graffiti Edition ($18,200)</option>
+                      <option value="Portofino Metallic" data-precio="19000">Portofino Metallic ($19,000)</option>
+                      <option value="Portofino Classic" data-precio="16800">Portofino Classic ($16,800)</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-3">
+                    <label for="selTalla" class="form-label">Talla</label>
+                    <select id="selTalla" class="form-select">
+                      <option value="" selected disabled>Elige</option>
+                      <option value="25">25</option>
+                      <option value="26">26</option>
+                      <option value="27">27</option>
+                      <option value="28">28</option>
+                      <option value="29">29</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-3">
+                    <label for="selColor" class="form-label">Color</label>
+                    <select id="selColor" class="form-select">
+                      <option value="" selected disabled>Elige</option>
+                      <option value="Blanco/Negro">Blanco/Negro</option>
+                      <option value="Azul/Negro">Azul/Negro</option>
+                      <option value="Rojo/Blanco">Rojo/Blanco</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-4">
+                    <label for="inpCantidad" class="form-label">Cantidad</label>
+                    <input id="inpCantidad" type="number" min="1" value="1" class="form-control">
+                  </div>
+
+                  <div class="col-12">
+                    <label for="nombreCliente" class="form-label">Tu nombre</label>
+                    <input type="text" id="nombreCliente" class="form-control" placeholder="Escribe tu nombre">
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="pills-personaliza" role="tabpanel"
+                aria-labelledby="pills-personaliza-tab" tabindex="0">
+                <p class="mb-2">Añade un toque personal a tus sneakers:</p>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="chkNombreNumero" data-precio="800">
+                      <label class="form-check-label" for="chkNombreNumero">Grabado de Iniciales/Número ($800)</label>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="chkParcheLiga" data-precio="500">
+                      <label class="form-check-label" for="chkParcheLiga">Parche Exclusivo D&G ($500)</label>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="inpNombre" class="form-label">Texto de Grabado (opcional)</label>
+                    <input id="inpNombre" type="text" class="form-control" placeholder="Ej: J.T.">
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="inpNumero" class="form-label">Número (opcional)</label>
+                    <input id="inpNumero" type="number" min="0" max="99" class="form-control" placeholder="10">
+                  </div>
+                  <div class="col-12">
+                    <label for="txtInstrucciones" class="form-label">Instrucciones específicas (Empaque, etc.)</label>
+                    <textarea id="txtInstrucciones" class="form-control" rows="3"
+                      placeholder="Ej: empaquetar para regalo"></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="pills-resumen" role="tabpanel" aria-labelledby="pills-resumen-tab" tabindex="0">
+                <h4 class="h6 mb-3">Resumen del Pedido</h4>
+                <div class="mb-3">
+                  <label for="selEnvio" class="form-label">Opciones de Envío</label>
+                  <select id="selEnvio" class="form-select">
+                    <option value="Recoger en tienda" data-precio="0">Recoger en boutique (Gratis)</option>
+                    <option value="Envío Estándar" data-precio="250" selected>Envío Estándar ($250)</option>
+                    <option value="Envío Express" data-precio="500">Envío Express ($500)</option>
+                  </select>
+                </div>
+
+                <div class="p-3 border rounded bg-light text-dark mb-3">
+                  <p class="mb-1">Cliente: <strong id="outNombre">—</strong></p>
+                  <ul id="outLista" class="list-unstyled">
+                    <li class="text-muted">Aún no has generado tu pedido.</li>
+                  </ul>
+                  <hr>
+                  <p class="fs-5 mb-0">TOTAL ESTIMADO: <strong id="outTotal">$0</strong></p>
+                </div>
+
+                <div class="d-flex gap-2 flex-wrap">
+                  <button type="submit" class="btn btn-dark" id="btnGenerarPedido">
+                    Generar Resumen y Total
+                  </button>
+                  <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalConfirmar"
+                    id="btnConfirmar" disabled>
+                    Confirmar Compra
+                  </button>
+                  <button type="reset" class="btn btn-outline-secondary">Limpiar Campos</button>
+                </div>
+              </div>
+            </div>
+          </form>
+        </section>
+        <section id="testimonios" class="my-5">
+          <h3 class="h5 mb-3">✨ Testimonios de Clientes</h3>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="p-3 border rounded testimonio testimonio-vip">
+                <h4 class="h6 mb-1">VALERIA S. ⭐⭐⭐⭐⭐</h4>
+                <p class="mb-0 small">Muy buenos productos con alto estilo. La calidad es inigualable, ¡una inversión!.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 border rounded testimonio">
+                <h4 class="h6 mb-1">ANTONIO R. ⭐⭐⭐⭐</h4>
+                <p class="mb-0 small">Me encantan los colores y el diseño. La entrega fue un poco lenta, pero valió la pena.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contacto" class="my-5">
+          <h3 class="h5 mb-3">✉️ Contacto</h3>
+          <form id="formContacto" class="row g-3" aria-label="Formulario de contacto">
+            <div class="col-md-6">
+              <label for="cNombre" class="form-label">Nombre</label>
+              <input type="text" id="cNombre" name="nombre" class="form-control" placeholder="Tu nombre">
+            </div>
+
+            <div class="col-md-6">
+              <label for="cEmail" class="form-label">Email</label>
+              <input type="email" id="cEmail" name="email1" class="form-control" placeholder="tucorreo@ejemplo.com">
+            </div>
+
+            <div class="col-md-6">
+              <label for="cEmail2" class="form-label">Confirmar Email</label>
+              <input type="email" id="cEmail2" name="email2" class="form-control" placeholder="tucorreo@ejemplo.com">
+            </div>
+
+            <div class="col-12">
+              <label for="cMsg" class="form-label">Mensaje</label>
+              <textarea id="cMsg" class="form-control" rows="3" placeholder="¿En qué te podemos ayudar?"></textarea>
+            </div>
+
+            <div class="col-12 d-flex gap-2">
+              <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+              <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+            </div>
+          </form>
+        </section>
+        </div>
+
+
+      <aside class="col-12 col-lg-4">
+
+        <div class="card mb-3 shadow-sm">
+          <div class="card-header bg-dark text-warning">Edición Limitada</div>
+          <div class="card-body">
+            <h5 class="card-title">Descubre Exclusivos</h5>
+            <p class="card-text small">Descubre los sneakers exclusivos que marcan tendencia en el mundo del lujo.</p>
+            <a href="https://www.dolcegabbana.com/es/hombre/zapatos" target="_blank"
+              class="btn btn-sm btn-outline-dark">Explorar Colección</a>
+          </div>
+        </div>
+
+        <div class="card mb-3 shadow-lg" style="width: 100%;">
+          <img src="Portofinoking.png.webp" class="card-img-top" alt="Imagen promocional Portofino King">
+          <div class="card-body">
+            <h5 class="card-title">Colección FW25</h5>
+            <p class="card-text small">Sneakers de la colección otoño-invierno 2025. ¡Disponibles ahora!</p>
+          </div>
+        </div>
+
+        <div class="card mb-3 bg-light text-dark">
+          <div class="card-header">¿Necesitas ayuda?</div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Llámanos: +52 722 123 4567</li>
+            <li class="list-group-item">Escríbenos: info@dgstore.com</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="modal fade" id="modalAviso" tabindex="-1" aria-labelledby="modalAvisoLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalAvisoLabel">Aviso Importante</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Esta es una página de demostración. Los precios y productos son solo maquetas. Todas las marcas registradas pertenecen a sus respectivos dueños.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalCupon" tabindex="-1" aria-labelledby="modalCuponLabel" aria-hidden="true">
+    <div class="modal-dialog modal-sm">
+      <div class="modal-content bg-warning text-dark">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalCuponLabel">🎉 Cupón de Bienvenida</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body text-center">
+          <p class="lead fw-bold">Usa el código:</p>
+          <p class="fs-4 bg-dark text-warning p-2 rounded">DG2025</p>
+          <p class="small mb-0">20% de descuento en tu primera compra.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalConfirmar" tabindex="-1" aria-labelledby="modalConfirmarLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title" id="modalConfirmarLabel">¡Pedido Generado con Éxito!</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="lead">Gracias por tu compra, <strong id="confirmNombre">cliente</strong>.</p>
+          <p>Hemos recibido tu pedido. Recibirás un correo de confirmación con los detalles y el número de seguimiento.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-success" data-bs-dismiss="modal">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toastAviso" class="toast align-items-center text-white bg-info border-0" role="alert" aria-live="assertive"
+      aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">
+          ✨ ¡Bienvenido a la tienda de lujo D&G!
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+          aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+  <a href="https://wa.me/527221234567" class="whatsapp-float" target="_blank" rel="noopener"
+    aria-label="Chatea por WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <footer class="bg-dark text-center text-white py-4 mt-5">
+    © 2025 DOLCE & GABANNA | G&B Store
+    <div class="mt-2">
+      <a href="https://www.facebook.com/jesustorres" target="_blank" rel="noopener" class="text-white me-3"
+        aria-label="Facebook">
+        <i class="fab fa-facebook fa-lg" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.instagram.com/_arturo.med" target="_blank" rel="noopener" class="text-white me-3"
+        aria-label="Instagram">
+        <i class="fab fa-instagram fa-lg" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.tiktok.com/@ramirez.______" target="_blank" rel="noopener" class="text-white me-3"
+        aria-label="TikTok">
+        <i class="fab fa-tiktok fa-lg" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.youtube.com/c/tuusuario" target="_blank" rel="noopener" class="text-white me-3"
+        aria-label="YouTube">
+        <i class="fab fa-youtube fa-lg" aria-hidden="true"></i>
+      </a>
+      <a href="https://x.com/tuusuario" target="_blank" rel="noopener" class="text-white" aria-label="X">
+        <i class="fab fa-x-twitter fa-lg" aria-hidden="true"></i>
+      </a>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
